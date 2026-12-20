@@ -1,0 +1,19 @@
+{
+ "tag": "qwen32b_awq",
+ "layer": 49,
+ "r": 0.2890275074194006,
+ "calibration_slope": 0.7514933672088235,
+ "quintile_mean_actual": [
+  -0.05863569450183066,
+  -0.014733241703814206,
+  0.0029679942392120532,
+  0.00271961677913816,
+  0.06768132518729465
+ ],
+ "top_minus_bottom_pp": 12.631701968912532,
+ "sd_actual_pp": 17.251055574872893,
+ "within_q_mean_spearman": 0.2505406027145158,
+ "n_q_within": 414,
+ "within_q_worst_above_median": 0.678743961352657,
+ "reliable_variance_explained": 0.09002047958003959
+}

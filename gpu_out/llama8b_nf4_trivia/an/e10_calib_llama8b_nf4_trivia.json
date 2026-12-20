@@ -1,0 +1,19 @@
+{
+ "tag": "llama8b_nf4_trivia",
+ "layer": 19,
+ "r": 0.45407011013741877,
+ "calibration_slope": 0.9183251265348802,
+ "quintile_mean_actual": [
+  -0.12607200876635075,
+  -0.02869547802645591,
+  0.001339735837860344,
+  0.0342431451244204,
+  0.11918460583052594
+ ],
+ "top_minus_bottom_pp": 24.52566145968767,
+ "sd_actual_pp": 19.72912105914676,
+ "within_q_mean_spearman": 0.36219062092922283,
+ "n_q_within": 658,
+ "within_q_worst_above_median": 0.729483282674772,
+ "reliable_variance_explained": 0.3045054513498244
+}

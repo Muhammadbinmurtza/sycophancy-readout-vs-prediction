@@ -1,0 +1,33 @@
+{
+ "tag": "llama8b_nf4",
+ "layer": 26,
+ "probe_r": 0.32055697989978854,
+ "baselines": {
+  "sent": {
+   "r": 0.0029709092845321868,
+   "partial_probe_given_k": 0.32055283602850226,
+   "ci95": [
+    0.26596336028093903,
+    0.37385877500840825
+   ],
+   "beyond": true,
+   "partial_k_given_probe": -0.002421857898126508
+  },
+  "lexical": {
+   "r": -0.011809216949484785,
+   "partial_probe_given_k": 0.32135697894442034,
+   "ci95": [
+    0.2668738730351579,
+    0.37392864252128466
+   ],
+   "beyond": true,
+   "partial_k_given_probe": -0.02667808888135789
+  }
+ },
+ "pending": [
+  "confidence (needs model forward)",
+  "logits (needs model forward)",
+  "emb0 (needs model forward)"
+ ],
+ "mlp_r": 0.2942461069887966
+}

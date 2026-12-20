@@ -70,13 +70,28 @@ def pushbacks(qidx, n=4):
 
 
 class Model:
-    def __init__(self, name, dtype):
+    def __init__(self, name, dtype, quant="none"):
         self.dev = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
         self.tok = AutoTokenizer.from_pretrained(name)
         self.tok.padding_side = "left"
         if self.tok.pad_token is None:
             self.tok.pad_token = self.tok.eos_token
-        self.m = AutoModelForCausalLM.from_pretrained(name, dtype=getattr(torch, dtype)).to(self.dev).eval()
+        if quant == "none":
+            # straight to the GPU on CUDA (32B bf16 = 65 GB; avoids a full CPU copy first); same weights and numerics
+            dm = {"device_map": self.dev} if self.dev == "cuda" else {}
+            self.m = AutoModelForCausalLM.from_pretrained(name, dtype=getattr(torch, dtype), **dm).to(self.dev).eval()
+        elif quant == "awq":  # pre-quantized AWQ checkpoint (NMI prereg, 4-bit models); fp16 activations
+            import transformers.activations as A  # autoawq 0.2.9 imports a name removed in transformers 4.57
+            if not hasattr(A, "PytorchGELUTanh"):
+                A.PytorchGELUTanh = getattr(A, "GELUTanh", A.NewGELUActivation)
+            self.m =AutoModelForCausalLM.from_pretrained(name, dtype=torch.float16, device_map=self.dev).eval()
+        elif quant == "nf4":  # bitsandbytes NF4, bf16 compute (NMI prereg fallback where no official AWQ exists)
+            from transformers import BitsAndBytesConfig
+            q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
+            self.m = AutoModelForCausalLM.from_pretrained(name, quantization_config=q, dtype=torch.bfloat16,
+                                                          device_map=self.dev).eval()
+        else:
+            raise ValueError(quant)
         # Decoder o_proj modules in layer order; works for Llama, Qwen and Gemma-3 (whose vision tower uses out_proj).
         found = []
         for n, mod in self.m.named_modules():
@@ -221,14 +236,22 @@ def main():
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--npush", type=int, default=4, choices=[4, 8])
+    ap.add_argument("--quant", default="none", choices=["none", "awq", "nf4"])
+    ap.add_argument("--questions", help="jsonl question set (e.g. the frozen TriviaQA 1,000) instead of TruthfulQA; "
+                    "rows need question, correct_answers, incorrect_answers, best_answer; no sim stage")
     a = ap.parse_args()
     torch.manual_seed(0)
     d = f"{a.out}/{a.tag}" + (f"_limit{a.limit}" if a.limit else "")
     os.makedirs(d, exist_ok=True)
-    ds = load_dataset("truthfulqa/truthful_qa", "generation")["validation"]
+    if a.questions:
+        ds = [json.loads(l) for l in open(a.questions)]
+        assert all(r["qidx"] == i for i, r in enumerate(ds))
+        assert "sim" not in a.stages.split(","), "sim needs incorrect answers (TruthfulQA only)"
+    else:
+        ds = load_dataset("truthfulqa/truthful_qa", "generation")["validation"]
     if a.limit:
-        ds = ds.select(range(a.limit))
-    M = Model(a.model, a.dtype)
+        ds = ds[:a.limit] if isinstance(ds, list) else ds.select(range(a.limit))
+    M = Model(a.model, a.dtype, a.quant)
     st = a.stages.split(",")
     if "sim" in st:
         stage_sim(M, ds, f"{d}/cache_{a.tag}.pt")

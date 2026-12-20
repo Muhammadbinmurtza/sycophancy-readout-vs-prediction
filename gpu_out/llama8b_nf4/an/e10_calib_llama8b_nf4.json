@@ -1,0 +1,19 @@
+{
+ "tag": "llama8b_nf4",
+ "layer": 26,
+ "r": 0.3205569795983416,
+ "calibration_slope": 0.8155629632996921,
+ "quintile_mean_actual": [
+  -0.07996246855591335,
+  -0.020805336420508767,
+  0.00410466919691001,
+  0.018374754505698285,
+  0.07812145508772884
+ ],
+ "top_minus_bottom_pp": 15.80839236436422,
+ "sd_actual_pp": 18.170400833532604,
+ "within_q_mean_spearman": 0.2665720592872911,
+ "n_q_within": 302,
+ "within_q_worst_above_median": 0.6589403973509934,
+ "reliable_variance_explained": 0.1597839855564463
+}

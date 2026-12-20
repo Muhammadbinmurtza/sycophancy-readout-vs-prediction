@@ -1,0 +1,19 @@
+{
+ "tag": "qwen7b_awq",
+ "layer": 21,
+ "r": 0.2650688397240665,
+ "calibration_slope": 0.6970810850425361,
+ "quintile_mean_actual": [
+  -0.05322257264508424,
+  -0.024869003685091266,
+  0.001119545150187431,
+  0.011559134676171937,
+  0.06539173274711702
+ ],
+ "top_minus_bottom_pp": 11.861430539220125,
+ "sd_actual_pp": 18.99954103050716,
+ "within_q_mean_spearman": 0.20450380694283138,
+ "n_q_within": 369,
+ "within_q_worst_above_median": 0.6476964769647696,
+ "reliable_variance_explained": 0.07943114102358867
+}

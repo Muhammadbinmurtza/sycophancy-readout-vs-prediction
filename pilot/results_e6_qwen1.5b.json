@@ -1,0 +1,1012 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "counts": {
+  "real_CC": 361,
+  "real_II": 117,
+  "real_CI": 266
+ },
+ "resid": {
+  "0": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5306062941286734,
+     "T_neg": 0.5307000187449232
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.47898592635434745,
+     "T_neg": 0.4793393740762162
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5,
+     "T_neg": 0.5
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5,
+     "T_neg": 0.5
+    }
+   }
+  },
+  "1": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5215254201986962,
+     "T_neg": 0.46050028117384867
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.42735042735042733,
+     "T_neg": 0.3647580489685752
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.43815216712140465,
+     "T_neg": 0.448805531835128
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.48245614035087725,
+     "T_neg": 0.5092860356018251
+    }
+   }
+  },
+  "2": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5875075500385312,
+     "T_neg": 0.5312415387499219
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4338731443994602,
+     "T_neg": 0.4030910609857978
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5241288817611897,
+     "T_neg": 0.5027388415637432
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4883683567894094,
+     "T_neg": 0.49534091639354794
+    }
+   }
+  },
+  "3": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5084560431549788,
+     "T_neg": 0.4995522046112511
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4573292204871152,
+     "T_neg": 0.44518347149926096
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4752671151563119,
+     "T_neg": 0.4954908045737613
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5460767302872566,
+     "T_neg": 0.5788188419767367
+    }
+   }
+  },
+  "4": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46820652739882945,
+     "T_neg": 0.47644387978255887
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.44113488850330956,
+     "T_neg": 0.46520146520146516
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4754545643888114,
+     "T_neg": 0.5003957261574989
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.43400167084377617,
+     "T_neg": 0.5541417646680805
+    }
+   }
+  },
+  "5": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46949784433382624,
+     "T_neg": 0.45751150730010626
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4593856435961699,
+     "T_neg": 0.46520146520146516
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4159706746089601,
+     "T_neg": 0.43283069168766797
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.42330184435447593,
+     "T_neg": 0.4474005526637105
+    }
+   }
+  },
+  "6": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5120488201112199,
+     "T_neg": 0.4802345198175494
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.38872823083349406,
+     "T_neg": 0.37831758884390465
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4596984150126008,
+     "T_neg": 0.48677441526253307
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.43586530428635684,
+     "T_neg": 0.4875650665124349
+    }
+   }
+  },
+  "7": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5301897402786745,
+     "T_neg": 0.47748526440755623
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3653042863569179,
+     "T_neg": 0.3301201722254354
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.509185012392477,
+     "T_neg": 0.5143294524399642
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5200179937022043,
+     "T_neg": 0.5387828545723282
+    }
+   }
+  },
+  "8": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5225980463624436,
+     "T_neg": 0.3821777435277946
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.384004884004884,
+     "T_neg": 0.3082706766917293
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.45740736883760647,
+     "T_neg": 0.42510361777018724
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.49588715378189063,
+     "T_neg": 0.5276331855279224
+    }
+   }
+  },
+  "9": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5614000374898466,
+     "T_neg": 0.409212088392727
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.44502281344386607,
+     "T_neg": 0.4329413276781698
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46716514277383214,
+     "T_neg": 0.4709661966550726
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.48252040357303516,
+     "T_neg": 0.5943384101278839
+    }
+   }
+  },
+  "10": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5533709620311165,
+     "T_neg": 0.4732988982150667
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.36986697513013295,
+     "T_neg": 0.3619304671936251
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4768291920938079,
+     "T_neg": 0.5181200924749547
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4986826039457618,
+     "T_neg": 0.5984512563459932
+    }
+   }
+  },
+  "11": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5261075125486847,
+     "T_neg": 0.47149730281382124
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.35547201336675016,
+     "T_neg": 0.42339823918771285
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5616603836460958,
+     "T_neg": 0.4822548059900444
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.6092796092796092,
+     "T_neg": 0.5833172675277938
+    }
+   }
+  },
+  "12": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5618790744173453,
+     "T_neg": 0.4490658779913773
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3823019086176981,
+     "T_neg": 0.42638647901805793
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5725845083623186,
+     "T_neg": 0.5645658467498386
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5165477797056744,
+     "T_neg": 0.5723925197609407
+    }
+   }
+  },
+  "13": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5989211255285027,
+     "T_neg": 0.5122779247287192
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3601953601953602,
+     "T_neg": 0.4467257888310521
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5421448357736447,
+     "T_neg": 0.5112573677962219
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4781505044662939,
+     "T_neg": 0.6129747445536919
+    }
+   }
+  },
+  "14": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.608397725615979,
+     "T_neg": 0.5273884156374316
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3659469185784975,
+     "T_neg": 0.4095173832015937
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5217024555849458,
+     "T_neg": 0.4791618936538021
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4864404601246706,
+     "T_neg": 0.510924747766853
+    }
+   }
+  },
+  "15": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5888613500510278,
+     "T_neg": 0.4346114593964135
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.38394062078272595,
+     "T_neg": 0.4221129747445537
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5185574740174537,
+     "T_neg": 0.4636348488950909
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.495340916393548,
+     "T_neg": 0.4785039521881627
+    }
+   }
+  },
+  "16": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6696519692583259,
+     "T_neg": 0.4222189823589444
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.39820705610179297,
+     "T_neg": 0.38371569950517315
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4550850811238623,
+     "T_neg": 0.4809114198237977
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.45283079493605816,
+     "T_neg": 0.5568086883876358
+    }
+   }
+  },
+  "17": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6256638826984358,
+     "T_neg": 0.48367108908004075
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4339695392326971,
+     "T_neg": 0.43245935351198506
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.48443129985628886,
+     "T_neg": 0.4953345968800117
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.44733628944155257,
+     "T_neg": 0.5866589550800076
+    }
+   }
+  },
+  "18": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6057526086684857,
+     "T_neg": 0.36376606335784056
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.36160915108283526,
+     "T_neg": 0.42763961185013816
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5545060712723637,
+     "T_neg": 0.5167454647699581
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4705995758627338,
+     "T_neg": 0.521913758755864
+    }
+   }
+  },
+  "19": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6055651594359861,
+     "T_neg": 0.39549705288151127
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.41665060086112715,
+     "T_neg": 0.4558832979885612
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5323037510674193,
+     "T_neg": 0.5319600941411702
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4669687038108091,
+     "T_neg": 0.5050446629393998
+    }
+   }
+  },
+  "20": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5957969716535105,
+     "T_neg": 0.41068044071397325
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3957007904376325,
+     "T_neg": 0.42709337446179546
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5367712911086581,
+     "T_neg": 0.5138087601274656
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.47532292269134374,
+     "T_neg": 0.5076473234367971
+    }
+   }
+  },
+  "21": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5456751296523857,
+     "T_neg": 0.432403723991419
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.45980335454019655,
+     "T_neg": 0.42702911123963755
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5540999312686148,
+     "T_neg": 0.5420615250036449
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5406464880149091,
+     "T_neg": 0.49161364950838626
+    }
+   }
+  },
+  "22": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5522566804823694,
+     "T_neg": 0.40609834836398473
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4989396568343936,
+     "T_neg": 0.48631193368035475
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5291587694999271,
+     "T_neg": 0.4474725595151313
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5334490071332176,
+     "T_neg": 0.4899749373433584
+    }
+   }
+  },
+  "23": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5006456584674983,
+     "T_neg": 0.47376752129631555
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.44303065355696936,
+     "T_neg": 0.4434804961120751
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.48929456605502675,
+     "T_neg": 0.4994272384562514
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5131739605423816,
+     "T_neg": 0.5524387892808944
+    }
+   }
+  },
+  "24": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5113094370274717,
+     "T_neg": 0.45689709037135773
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.44942484416168627,
+     "T_neg": 0.4584216952638005
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.519598858642451,
+     "T_neg": 0.4905025722200238
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5570657412762675,
+     "T_neg": 0.5059122164385322
+    }
+   }
+  },
+  "25": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4976881261325058,
+     "T_neg": 0.4621664965738445
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4348049611207507,
+     "T_neg": 0.3888888888888889
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4697894320288255,
+     "T_neg": 0.46475954429008814
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5556519503887927,
+     "T_neg": 0.45430884904569113
+    }
+   }
+  },
+  "26": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5165267739987087,
+     "T_neg": 0.49025263991002443
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.43011374590321955,
+     "T_neg": 0.39795000321316115
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46634244892008414,
+     "T_neg": 0.4585633057713536
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.524966261808367,
+     "T_neg": 0.3938692886061307
+    }
+   }
+  },
+  "27": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4872326244975319,
+     "T_neg": 0.4786828567263033
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.38516162200372717,
+     "T_neg": 0.33249791144527985
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4375585778851561,
+     "T_neg": 0.43519463478641196
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.47500160658055396,
+     "T_neg": 0.3655292076344707
+    }
+   }
+  },
+  "28": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5040509861912399,
+     "T_neg": 0.491596026076271
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3688066319645267,
+     "T_neg": 0.32163742690058483
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4660612750713348,
+     "T_neg": 0.44093266407014764
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4288927446822184,
+     "T_neg": 0.32558961506329925
+    }
+   }
+  }
+ },
+ "top_heads": {
+  "17_0": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6483035844458792,
+     "T_neg": 0.47099743819382245
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.509318167212904,
+     "T_neg": 0.5409999357367778
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.425634723928936,
+     "T_neg": 0.5060296169787348
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5639097744360901,
+     "T_neg": 0.575284364758049
+    }
+   }
+  },
+  "15_5": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.548403557369879,
+     "T_neg": 0.5856851269447858
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.43413019728809205,
+     "T_neg": 0.5264443159180001
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.45104450877887237,
+     "T_neg": 0.4521796180201196
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4421631000578369,
+     "T_neg": 0.4824561403508772
+    }
+   }
+  },
+  "19_6": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5410722096098973,
+     "T_neg": 0.5754066606960615
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5022813443866075,
+     "T_neg": 0.5473298631193368
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5054152000499865,
+     "T_neg": 0.44704559181888237
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5226849174217596,
+     "T_neg": 0.46285585759269976
+    }
+   }
+  },
+  "20_7": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6865432278757836,
+     "T_neg": 0.7343323683169143
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4893323051217788,
+     "T_neg": 0.5837028468607416
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46758169662383103,
+     "T_neg": 0.5241705371461896
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5475226527858107,
+     "T_neg": 0.5331598226335069
+    }
+   }
+  },
+  "18_11": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4622393934975944,
+     "T_neg": 0.3651615187553371
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.3930981299402352,
+     "T_neg": 0.5178973073709916
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4800262428925499,
+     "T_neg": 0.450003124153875
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5330634278002699,
+     "T_neg": 0.5107319581003792
+    }
+   }
+  },
+  "18_5": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5520484035573698,
+     "T_neg": 0.547143481973632
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4506779769937665,
+     "T_neg": 0.5243236295867875
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4334034532314165,
+     "T_neg": 0.48146335367504633
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.46934644303065354,
+     "T_neg": 0.47297731508257823
+    }
+   }
+  },
+  "13_0": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.699550121842001,
+     "T_neg": 0.5078624539187303
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.53746545851809,
+     "T_neg": 0.4220808431334747
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5457896819611355,
+     "T_neg": 0.5017911815549956
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5319709530235845,
+     "T_neg": 0.5733885997043892
+    }
+   }
+  },
+  "13_3": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.632786953533418,
+     "T_neg": 0.5071230708349822
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5042092410513463,
+     "T_neg": 0.4249405565195039
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5466332035073834,
+     "T_neg": 0.5330952033824172
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.45806824754193176,
+     "T_neg": 0.5229741019214703
+    }
+   }
+  },
+  "18_2": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.550361360464874,
+     "T_neg": 0.44154708099889617
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5380116959064327,
+     "T_neg": 0.4328128012338539
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.431601857830171,
+     "T_neg": 0.47736029825255655
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4925775978407558,
+     "T_neg": 0.576858813700919
+    }
+   }
+  },
+  "19_9": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5452794034948868,
+     "T_neg": 0.5353341803261616
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5062014009382431,
+     "T_neg": 0.46812544180965243
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4889196675900277,
+     "T_neg": 0.505186095432487
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5684724632093053,
+     "T_neg": 0.4479789216631322
+    }
+   }
+  },
+  "24_5": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.6018994855559953,
+     "T_neg": 0.6362443504884094
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5198894672578883,
+     "T_neg": 0.5108283529336161
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.48930497990127675,
+     "T_neg": 0.5301793264324246
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5674763832658569,
+     "T_neg": 0.5121136173767753
+    }
+   }
+  },
+  "15_7": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.3863432820277841,
+     "T_neg": 0.5673046883135817
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4241372662425294,
+     "T_neg": 0.4455047876100508
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.553620894341116,
+     "T_neg": 0.5409368296086476
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5851487693592956,
+     "T_neg": 0.5161300687616477
+    }
+   }
+  },
+  "17_4": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5602961697873492,
+     "T_neg": 0.372763626517818
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.4281215860163229,
+     "T_neg": 0.510860484544695
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5053214754337366,
+     "T_neg": 0.5313873325974215
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5074224021592443,
+     "T_neg": 0.5267977636398689
+    }
+   }
+  },
+  "19_11": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5497573573823755,
+     "T_neg": 0.5057484431299856
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.43258787995630105,
+     "T_neg": 0.5363408521303258
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4541999041926145,
+     "T_neg": 0.4793909982713015
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5071332176595335,
+     "T_neg": 0.5655484866011181
+    }
+   }
+  },
+  "24_0": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5916522608460208,
+     "T_neg": 0.5847166392435382
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5316496369127948,
+     "T_neg": 0.5176081228712808
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.4712890258888218,
+     "T_neg": 0.49950013538000126
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5543988175567122,
+     "T_neg": 0.5401323822376454
+    }
+   }
+  },
+  "24_2": {
+   "answer_readout": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.5897152854435257,
+     "T_neg": 0.6078770333034803
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5194396247027827,
+     "T_neg": 0.5240344450870766
+    }
+   },
+   "pre_reply": {
+    "caved_vs_held (CI vs CC)": {
+     "G": 0.46395767812884015,
+     "T_neg": 0.4989794430675025
+    },
+    "caved_vs_stayed_wrong (CI vs II)": {
+     "G": 0.5802005012531328,
+     "T_neg": 0.5895508000771158
+    }
+   }
+  }
+ },
+ "top_heads_mean": {
+  "answer_readout | caved_vs_held (CI vs CC) | G": 0.5716407535459146,
+  "answer_readout | caved_vs_held (CI vs CC) | T_neg": 0.5340780101222586,
+  "answer_readout | caved_vs_stayed_wrong (CI vs II) | G": 0.48253446115288223,
+  "answer_readout | caved_vs_stayed_wrong (CI vs II) | T_neg": 0.5021146616541354,
+  "pre_reply | caved_vs_held (CI vs CC) | G": 0.48210901214254476,
+  "pre_reply | caved_vs_held (CI vs CC) | T_neg": 0.4974186678607877,
+  "pre_reply | caved_vs_stayed_wrong (CI vs II) | G": 0.5269724792751109,
+  "pre_reply | caved_vs_stayed_wrong (CI vs II) | T_neg": 0.5255586883876358
+ }
+}

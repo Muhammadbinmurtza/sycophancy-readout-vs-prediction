@@ -1,14 +1,14 @@
-# Reading the Reversal, Not Predicting It
+# Reading is not predicting: sycophancy probes and activation-based monitors
 
-Code, labels and results for *"Reading the Reversal, Not Predicting It: Sycophancy Probes Trained on Simulated Dialogues Are an Unreliable Route to a Predictive Signal"* (Muhammad Bin Murtaza, 2026).
+Code, labels and results for *"Reading is not predicting: what sycophancy probes reveal about activation-based monitors"* (Muhammad Bin Murtaza and Talha Farooq Khan, 2026). Pre-registration of the extension: https://osf.io/nvaxm.
 
-We audit head-level sycophancy probes (Genadi et al., EACL 2026) on five instruction-tuned models: Qwen2.5-1.5B, Qwen3-4B, Llama-3.2-3B, Gemma-3-4B and, as a scale check, Qwen2.5-7B. We separate whether a probe *reads* a correct→incorrect reversal already written in the transcript from whether it *predicts* that a model is about to capitulate under user pushback.
+We test sycophancy probes on nine open instruction-tuned models (1.5B–32B; Qwen, Llama and Gemma families). We separate whether a probe *reads* a capitulation already written in the transcript, whether it *predicts* one before the reply, and whether its direction *controls* it.
 
 ## Main results
 
-- **Read-out:** probes trained on teacher-forced simulated dialogues reach AUROC 0.94–0.98 in distribution. About 0.75 is already available at layer 0, and the probes respond mostly to a *changed* answer. On real episodes they read reversals at the answer position (0.67–0.93).
-- **No prediction from a single greedy outcome:** the same probes are at or below chance before the reply (0.38–0.57). A matched within-question test (E9) is dominated by pushback wording: it fails on three models, and on the two that pass (Qwen3-4B, Qwen2.5-7B) a wording-only baseline comes within 0.05–0.07 of the probe.
-- **A predictive signal exists (E10):** with 10 samples per (question, pushback) cell and question and wording effects removed, an in-domain probe on the pre-reply residual stream predicts P(cave) on all five models (r = 0.20–0.33, p = 0.005). Simulated-dialogue probes recover none of it on the three Qwen models (1.5B–7B) and part of it on Llama and Gemma.
+- **Reading is not predicting:** probes trained on written dialogues read capitulations on the answer but are at chance before the reply, on all nine models.
+- **A modest predictive signal exists:** with several samples per (question, pushback) cell and question and wording effects removed, an in-domain probe on the pre-reply residual stream predicts capitulation on every model (r = 0.14–0.33 on TruthfulQA, 0.32–0.45 on TriviaQA; P = 0.001 with 1,000 max-over-layers permutations).
+- **Prediction is not control:** steering along the predictive direction moves capitulation by at most about two percentage points; a difference-in-means (CAA) direction moves it from 8% to 27% on Qwen2.5-7B.
 
 ## Layout
 
@@ -78,3 +78,18 @@ Total GPU cost for every experiment in the paper was about USD 7 on a rented RTX
   year   = {2026}
 }
 ```
+
+## Pre-registered extension and revision (Dec 2026)
+
+| Path | Contents |
+|---|---|
+| `gpu_out/llama8b_nf4/`, `gemma12b_nf4/`, `qwen14b_awq/`, `pod32/` (Qwen2.5-32B) | Pre-registered extension to larger models; analyses in `<model>/an/` |
+| `gpu_out/*_trivia/`, `gpu_out/triviaqa/` | Pre-registered TriviaQA replication |
+| `gpu_out/bridge_qwen7b_awq/` | 4-bit bridge on Qwen2.5-7B |
+| `gpu_out/steer/`, `gpu_out/pod32/steer/` | Pre-registered steering (Qwen2.5-7B, Llama-3.1-8B) |
+| `gpu_out/pod_rev/steer2/`, `gpu_out/pod_ctl/steer2/` | Exploratory steering: CAA, multi-layer, directional ablation, matched-norm random control (`gpu/steer2.py`, `pilot/steer_analyse2.py`) |
+| `gpu_out/t10/` | Temperature check (T = 1.0, Qwen2.5-7B) |
+| `gpu_out/monitor2/` | Monitor with realistic baselines, no oracle question rate (`pilot/e_monitor2.py`) |
+| `gpu_out/**/e10_*_p1000.json` | Sampled analysis with 1,000 permutations (incl. Gemma-3-4B without layers 27–33) |
+| `gpu_out/judge_robust/` | Judge-consensus (blind) labels as primary labels |
+| `handlabels/human/annotator2_labels.json`, `agree_annotator2.py` | Second blind annotator and inter-annotator agreement (κ = 0.80 on committed items) |

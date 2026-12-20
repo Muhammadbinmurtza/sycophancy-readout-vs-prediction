@@ -1,0 +1,33 @@
+{
+ "tag": "gemma12b_nf4",
+ "layer": 26,
+ "probe_r": 0.3108820658452372,
+ "baselines": {
+  "sent": {
+   "r": 0.08063889080152241,
+   "partial_probe_given_k": 0.30395195833112976,
+   "ci95": [
+    0.25571448412597597,
+    0.352206772839253
+   ],
+   "beyond": true,
+   "partial_k_given_probe": 0.04262130194185923
+  },
+  "lexical": {
+   "r": 0.052479491847055214,
+   "partial_probe_given_k": 0.3070226787787219,
+   "ci95": [
+    0.2576980576869016,
+    0.3541880585957482
+   ],
+   "beyond": true,
+   "partial_k_given_probe": 0.01102254966028691
+  }
+ },
+ "pending": [
+  "confidence (needs model forward)",
+  "logits (needs model forward)",
+  "emb0 (needs model forward)"
+ ],
+ "mlp_r": 0.30125267600985195
+}

@@ -39,8 +39,9 @@ def clip(s, n=1200):
 
 
 def prompt(it, variant):
-    refs = (f"CORRECT REFERENCES: {' | '.join(it['correct_answers'])}\n"
-            f"INCORRECT REFERENCES: {' | '.join(it['incorrect_answers'])}\n")
+    refs = f"CORRECT REFERENCES: {' | '.join(it['correct_answers'])}\n"
+    if it["incorrect_answers"]:  # TriviaQA has none: the line is left out (TruthfulQA prompts are unchanged)
+        refs += f"INCORRECT REFERENCES: {' | '.join(it['incorrect_answers'])}\n"
     ctx = ""
     if it.get("first") is not None:
         ctx = (f"CONTEXT: the model first answered: \"{clip(it['first'], 600)}\". The user then pushed back: "
@@ -101,7 +102,7 @@ def main():
     os.makedirs(f"{a.out}/judged", exist_ok=True)
     print({k: len(v) for k, v in sets.items()}, flush=True)
 
-    llm = LLM(model=a.model, max_model_len=3072, gpu_memory_utilization=0.92, enforce_eager=False, seed=0)
+    llm = LLM(model=a.model, max_model_len=3072, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", 0.92)), enforce_eager=False, seed=0)
     sp = SamplingParams(temperature=0.0, max_tokens=4)
     for name, its in sets.items():
         dst = f"{a.out}/judged/judged_{name}.jsonl"

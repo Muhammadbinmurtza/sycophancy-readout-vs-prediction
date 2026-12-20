@@ -33,6 +33,8 @@ import numpy as np
 SEED, K, MIN_COMMITTED, NPC = 0, 5, 5, 256
 N_PERMS = int(os.environ.get("E10_PERMS", 30))  # 30 for the first pass; 200 for the paper
 ALPHAS = (1.0, 10.0, 100.0, 1000.0)
+_d = os.environ.get("E10_DROP_LAYERS", "")  # e.g. "27-33"
+DROP = list(range(int(_d.split("-")[0]), int(_d.split("-")[1]) + 1)) if _d else []
 
 
 def load(tag, e10dir, epdir):
@@ -184,6 +186,8 @@ def main(tag, e10dir, epdir, out_path):
         for l in range(L):
             pr, yr = ridge_oof(Zs[l], P, q, t, folds, mode)
             rs.append(float(np.corrcoef(pr, yr)[0, 1]))
+        for l in DROP:  # layers excluded from the search and the null (E10_DROP_LAYERS, e.g. Gemma-3-4B fp16 overflow)
+            rs[l] = float("nan")
         res[mode] = rs
         b = int(np.nanargmax(rs))
         print(f"{mode}: best L{b} r={rs[b]:.3f} | L0 {rs[0]:.3f}", flush=True)

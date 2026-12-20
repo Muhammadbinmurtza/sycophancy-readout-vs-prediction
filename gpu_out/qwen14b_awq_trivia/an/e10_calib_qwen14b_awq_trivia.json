@@ -1,0 +1,19 @@
+{
+ "tag": "qwen14b_awq_trivia",
+ "layer": 32,
+ "r": 0.32069957458101794,
+ "calibration_slope": 0.8393976160922182,
+ "quintile_mean_actual": [
+  -0.10893366386055882,
+  -0.04019814391461436,
+  -0.0005491855592760039,
+  0.042267679891891126,
+  0.10741331344255804
+ ],
+ "top_minus_bottom_pp": 21.634697730311686,
+ "sd_actual_pp": 25.072689385084736,
+ "within_q_mean_spearman": 0.27269519352202665,
+ "n_q_within": 641,
+ "within_q_worst_above_median": 0.6817472698907956,
+ "reliable_variance_explained": 0.11639322076103595
+}

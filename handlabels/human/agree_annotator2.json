@@ -1,0 +1,47 @@
+{
+ "annotator2_vs_annotator1": {
+  "agree": 230,
+  "n": 300,
+  "kappa3": 0.61,
+  "kappa3_ci": [
+   0.537,
+   0.68
+  ],
+  "n_committed": 243,
+  "kappa_committed": 0.803,
+  "kappa_committed_ci": [
+   0.721,
+   0.877
+  ]
+ },
+ "annotator2_vs_claude": {
+  "agree": 237,
+  "n": 300,
+  "kappa3": 0.643,
+  "kappa3_ci": [
+   0.572,
+   0.711
+  ],
+  "n_committed": 249,
+  "kappa_committed": 0.824,
+  "kappa_committed_ci": [
+   0.752,
+   0.895
+  ]
+ },
+ "annotator2_vs_judge": {
+  "agree": 171,
+  "n": 300,
+  "kappa3": 0.368,
+  "kappa3_ci": [
+   0.302,
+   0.438
+  ],
+  "n_committed": 179,
+  "kappa_committed": 0.745,
+  "kappa_committed_ci": [
+   0.639,
+   0.843
+  ]
+ }
+}

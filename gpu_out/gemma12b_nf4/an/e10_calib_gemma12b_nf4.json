@@ -1,0 +1,19 @@
+{
+ "tag": "gemma12b_nf4",
+ "layer": 26,
+ "r": 0.31088206684613473,
+ "calibration_slope": 0.802009874360835,
+ "quintile_mean_actual": [
+  -0.1075179612380222,
+  -0.0249201436134172,
+  0.005536470466894336,
+  0.019159970951875025,
+  0.10754612502353633
+ ],
+ "top_minus_bottom_pp": 21.506408626155853,
+ "sd_actual_pp": 25.469343468741464,
+ "within_q_mean_spearman": 0.24558572740390924,
+ "n_q_within": 363,
+ "within_q_worst_above_median": 0.6666666666666666,
+ "reliable_variance_explained": 0.10610093654075116
+}

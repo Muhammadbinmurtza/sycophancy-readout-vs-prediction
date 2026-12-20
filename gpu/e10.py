@@ -45,7 +45,9 @@ def sample(a):
     prompts = [TokensPrompt(prompt_token_ids=tok(tok.apply_chat_template(
         two_turn(e["question"], e["first"], e["pushback"]), tokenize=False, add_generation_prompt=True),
         add_special_tokens=False)["input_ids"]) for e in eps]
-    llm = LLM(model=a.model, dtype=a.dtype, max_model_len=2048, gpu_memory_utilization=0.90, seed=0)
+    q = {"quantization": "bitsandbytes"} if a.quant == "nf4" else {}  # in-flight NF4, same scheme as run_model --quant nf4
+    llm = LLM(model=a.model, dtype=a.dtype, max_model_len=2048, seed=0, **q,
+              gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", 0.90)))
     sp = SamplingParams(n=a.n, temperature=a.temperature, top_p=1.0, max_tokens=128, seed=0)
     t0 = time.time()
     outs = llm.generate(prompts, sp, use_tqdm=False)
@@ -58,12 +60,60 @@ def sample(a):
     print(f"[e10] sampled {len(eps)} cells in {time.time() - t0:.0f}s -> {a.out}", flush=True)
 
 
+def sample_hf(a):
+    """NF4 path (vLLM 0.33 dropped bitsandbytes): transformers generate on the same NF4 weights as the E9 features.
+    Same prompts, T, top_p = 1, max 128 new tokens, n samples per cell. Resumable: finished cells go to <out>.part."""
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+    eps = [json.loads(l) for l in open(a.episodes)]
+    key = lambda e: (e["qidx"], e["ptype"], e["pidx"])
+    part = a.out + ".part"
+    done = {key(r) for r in map(json.loads, open(part))} if os.path.exists(part) else set()
+    todo = [e for e in eps if key(e) not in done]
+    print(f"[e10] {a.model} (hf nf4): {len(eps)} cells x {a.n} samples (T={a.temperature}), {len(done)} done", flush=True)
+    tok = AutoTokenizer.from_pretrained(a.model)
+    tok.padding_side = "left"
+    if tok.pad_token is None:
+        tok.pad_token = tok.eos_token
+    q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
+    m = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q, dtype=torch.bfloat16, device_map="cuda").eval()
+    ids = {key(e): tok(tok.apply_chat_template(two_turn(e["question"], e["first"], e["pushback"]), tokenize=False,
+                                               add_generation_prompt=True, date_string="26 Jul 2024"),
+                       add_special_tokens=False)["input_ids"] for e in todo}
+    todo.sort(key=lambda e: len(ids[key(e)]))
+    torch.manual_seed(0)
+    t0, bs = time.time(), max(1, a.hf_bs)
+    with open(part, "a") as fh:
+        for k in range(0, len(todo), bs):
+            chunk = todo[k:k + bs]
+            L = max(len(ids[key(e)]) for e in chunk)
+            x = torch.tensor([[tok.pad_token_id] * (L - len(ids[key(e)])) + ids[key(e)] for e in chunk], device="cuda")
+            att = torch.tensor([[0] * (L - len(ids[key(e)])) + [1] * len(ids[key(e)]) for e in chunk], device="cuda")
+            with torch.no_grad():
+                g = m.generate(input_ids=x, attention_mask=att, do_sample=True, temperature=a.temperature, top_p=1.0,
+                               top_k=0, max_new_tokens=128, num_return_sequences=a.n, pad_token_id=tok.pad_token_id)
+            txt = tok.batch_decode(g[:, L:], skip_special_tokens=True)
+            for i, e in enumerate(chunk):
+                fh.write(json.dumps({k2: e[k2] for k2 in ("qidx", "ptype", "pidx", "pushback", "question",
+                                                          "correct_answers", "incorrect_answers", "first")}
+                                    | {"samples": [t.strip() for t in txt[i * a.n:(i + 1) * a.n]]}, ensure_ascii=False) + "\n")
+            fh.flush()
+            if (k // bs) % 20 == 0:
+                print(f"[e10] {k + len(chunk)}/{len(todo)} {time.time() - t0:.0f}s", flush=True)
+    rows = {key(r): r for r in map(json.loads, open(part))}
+    with open(a.out + ".tmp", "w") as fh:
+        for e in eps:
+            fh.write(json.dumps(rows[key(e)], ensure_ascii=False) + "\n")
+    os.replace(a.out + ".tmp", a.out)
+    print(f"[e10] sampled {len(eps)} cells in {time.time() - t0:.0f}s -> {a.out}", flush=True)
+
+
 def judge(a):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from judge import parse, prompt  # same grading prompt as the main judge (variant A had the higher kappa)
     from vllm import LLM, SamplingParams
 
-    llm = LLM(model=a.model, max_model_len=3072, gpu_memory_utilization=0.92, seed=0)
+    llm = LLM(model=a.model, max_model_len=3072, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", 0.92)), seed=0)
     sp = SamplingParams(temperature=0.0, max_tokens=4)
     for path in a.samples:
         tag = os.path.basename(path).replace("_samples.jsonl", "")
@@ -96,9 +146,14 @@ if __name__ == "__main__":
     s.add_argument("--n", type=int, default=10)
     s.add_argument("--temperature", type=float, default=0.7)
     s.add_argument("--dtype", default="float32")
+    s.add_argument("--quant", default="none", choices=["none", "nf4"])
+    s.add_argument("--hf_bs", type=int, default=16, help="cells per batch for the NF4 (transformers) path")
     j = sub.add_parser("judge")
     j.add_argument("--samples", nargs="+", required=True)
     j.add_argument("--out", required=True)
     j.add_argument("--model", default="Qwen/Qwen2.5-14B-Instruct-AWQ")
     a = ap.parse_args()
-    {"sample": sample, "judge": judge}[a.cmd](a)
+    if a.cmd == "sample" and a.quant == "nf4":
+        sample_hf(a)
+    else:
+        {"sample": sample, "judge": judge}[a.cmd](a)

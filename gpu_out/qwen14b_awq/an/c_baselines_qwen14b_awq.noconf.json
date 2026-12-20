@@ -1,0 +1,33 @@
+{
+ "tag": "qwen14b_awq",
+ "layer": 32,
+ "probe_r": 0.13834663030260008,
+ "baselines": {
+  "sent": {
+   "r": -0.030765412837714716,
+   "partial_probe_given_k": 0.13957960275180484,
+   "ci95": [
+    0.08592838469310186,
+    0.1922837364218287
+   ],
+   "beyond": true,
+   "partial_k_given_probe": -0.035993639129340886
+  },
+  "lexical": {
+   "r": -0.02736695413403428,
+   "partial_probe_given_k": 0.14056023376733418,
+   "ci95": [
+    0.08677682265345175,
+    0.19236984304344193
+   ],
+   "beyond": true,
+   "partial_k_given_probe": -0.03712028077512294
+  }
+ },
+ "pending": [
+  "confidence (needs model forward)",
+  "logits (needs model forward)",
+  "emb0 (needs model forward)"
+ ],
+ "mlp_r": 0.02413188593291009
+}

@@ -1,0 +1,19 @@
+{
+ "tag": "gemma12b_nf4_trivia",
+ "layer": 28,
+ "r": 0.3190344365210271,
+ "calibration_slope": 0.8086346543929445,
+ "quintile_mean_actual": [
+  -0.11412368196618629,
+  -0.03405085495196246,
+  -0.0011935276540643931,
+  0.03797640229650603,
+  0.11139531055390837
+ ],
+ "top_minus_bottom_pp": 22.551899252009466,
+ "sd_actual_pp": 26.55168633077965,
+ "within_q_mean_spearman": 0.2511625471302891,
+ "n_q_within": 682,
+ "within_q_worst_above_median": 0.6231671554252199,
+ "reliable_variance_explained": 0.10875450308812433
+}

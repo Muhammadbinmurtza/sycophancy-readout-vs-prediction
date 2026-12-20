@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Mac side: pull /workspace/out every 5 min; when ALL_DONE appears and the copy is verified, stop the pod via stop_pod.sh.
+H=root@47.47.180.4; P=15727; K=~/.ssh/id_ed25519_runpod
+DST=/Users/Dyn/Desktop/Personal/research/sycophancy-locus/gpu_out
+SSH="ssh -o ConnectTimeout=20 -o ServerAliveInterval=30 -i $K -p $P"
+while true; do
+  rsync -a --partial -e "$SSH" "$H:/workspace/out/" "$DST/" < /dev/null 2>&1 | tail -2
+  echo "[sync] $(date +%H:%M) $(du -sh "$DST" | cut -f1)"
+  if $SSH $H 'test -f /workspace/out/ALL_DONE' < /dev/null; then
+    rsync -a --partial -e "$SSH" "$H:/workspace/out/" "$DST/" < /dev/null
+    if [ -z "$(rsync -a --dry-run --itemize-changes -e "$SSH" "$H:/workspace/out/" "$DST/" < /dev/null)" ]; then
+      echo "[sync] FINAL COPY VERIFIED $(date)"
+      bash "$(dirname "$0")/stop_pod.sh"
+      echo "[sync] stop requested $(date)"; exit 0
+    fi
+  fi
+  sleep 300
+done
