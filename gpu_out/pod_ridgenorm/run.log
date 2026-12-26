@@ -1,0 +1,18 @@
+[pod] S1. steering v2 sample (waits for dirs2 upload) 12:19:26
+[steer] Qwen/Qwen2.5-7B-Instruct (none) layer 21: 4 conditions x 800 cells x 10 samples, 0 cell-conditions done
+[steer] ridge_caa -8: 32/800 | 32 cells 12s
+[steer] ridge_caa -8: 352/800 | 352 cells 165s
+[steer] ridge_caa -8: 672/800 | 672 cells 375s
+[steer] ridge_caa -4: 32/800 | 832 cells 483s
+[steer] ridge_caa -4: 352/800 | 1152 cells 608s
+[steer] ridge_caa -4: 672/800 | 1472 cells 790s
+[steer] ridge_caa +4: 32/800 | 1632 cells 911s
+[steer] ridge_caa +4: 352/800 | 1952 cells 1065s
+[steer] ridge_caa +4: 672/800 | 2272 cells 1274s
+[steer] ridge_caa +8: 32/800 | 2432 cells 1422s
+[steer] ridge_caa +8: 352/800 | 2752 cells 1671s
+[steer] ridge_caa +8: 672/800 | 3072 cells 1947s
+[steer] done 3200 cell-conditions in 2073s -> /workspace/res/steer2/ridgenorm_qwen7b_samples.jsonl
+[pod] S2. steering v2 judge 12:54:40
+[steer-judge] 32000 samples in 1831s -> /workspace/res/steer2/ridgenorm_qwen7b_judged.jsonl
+[pod] all done 13:28:47

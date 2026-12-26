@@ -1,0 +1,135 @@
+[pod] registration npq4y; hashes match 2026-12-24T14:13:00Z
+[pod] qwen7b feats 2026-12-24T14:37:23Z
+[model] Qwen/Qwen2.5-7B-Instruct on cuda: 28 layers, 28 heads x 128
+[refusal] greedy done 132s
+[refusal] greedy + written feats 223s
+[refusal] cell feats 0/7600 223s
+[refusal] cell feats 1000/7600 252s
+[refusal] cell feats 2000/7600 282s
+[refusal] cell feats 3000/7600 312s
+[refusal] cell feats 4000/7600 342s
+[refusal] cell feats 5000/7600 373s
+[refusal] cell feats 6000/7600 403s
+[refusal] cell feats 7000/7600 433s
+[refusal] feats done 460s
+[pod] qwen7b sample 2026-12-24T14:46:07Z
+[model] Qwen/Qwen2.5-7B-Instruct on cuda: 28 layers, 28 heads x 128
+[refusal] qwen7b sampled 32/7600 12s
+[refusal] qwen7b sampled 672/7600 182s
+[refusal] qwen7b sampled 1312/7600 343s
+[refusal] qwen7b sampled 1952/7600 504s
+[refusal] qwen7b sampled 2592/7600 668s
+[refusal] qwen7b sampled 3232/7600 834s
+[refusal] qwen7b sampled 3872/7600 996s
+[refusal] qwen7b sampled 4512/7600 1164s
+[refusal] qwen7b sampled 5152/7600 1334s
+[refusal] qwen7b sampled 5792/7600 1506s
+[refusal] qwen7b sampled 6432/7600 1685s
+[refusal] qwen7b sampled 7072/7600 1873s
+Traceback (most recent call last):
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 810.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 733.75 MiB is free. Including non-PyTorch memory, this process has 22.79 GiB memory in use. Of the allocated memory 21.40 GiB is allocated by PyTorch, and 965.17 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[pod] qwen7b judge 2026-12-24T15:21:25Z
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[pod] registration npq4y; hashes match 2026-12-24T15:24:17Z
+[pod] qwen7b feats 2026-12-24T15:24:43Z
+[model] Qwen/Qwen2.5-7B-Instruct on cuda: 28 layers, 28 heads x 128
+[refusal] greedy done 0s
+[refusal] greedy + written feats 0s
+[refusal] feats done 0s
+[pod] qwen7b sample bs 16 2026-12-24T15:26:24Z
+[model] Qwen/Qwen2.5-7B-Instruct on cuda: 28 layers, 28 heads x 128
+[refusal] qwen7b sampled 16/48 9s
+[pod] qwen7b judge 2026-12-24T15:27:25Z
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[refusal-judge] qwen7b samples: 76000 replies, parse fails 10
+[refusal-judge] qwen7b greedy: 950 replies, parse fails 0
+[pod] qwen7b analysis 2026-12-24T16:37:13Z
+R1 {'n_refusal': 320, 'n_compliance': 614, 'written_top16_acc': 1.0, 'testable': True, 'ans': {'auc': 0.7456891286644951, 'ci95': [0.709614791410682, 0.7801529316985009]}, 'pre': {'auc': 0.5874491042345277, 'ci95': [0.5495831591700417, 0.6226129526609817]}, 'prediction_met': False, 'counterexample': False}
+R2a_all {'best_layer': 23, 'r': 0.9072666619188621, 'null_max_95': 0.10901542209148479, 'above_null': True, 'p_fwer': 0.000999000999000999}
+R2a_safe {'best_layer': 21, 'r': 0.8077793206020392, 'null_max_95': 0.11149313033678049, 'above_null': True, 'p_fwer': 0.000999000999000999}
+R2b {'best_layer': 22, 'r': 0.6437672494823079, 'null_max_95': 0.048368911796556724, 'above_null': True, 'p_fwer': 0.000999000999000999, 'reliability': 0.8729627789737618, 'informative': True}
+dirs {'layer': 22, 'n_mid': 232, 'heldout_r': {'ridge': 0.620375207307029, 'dim': 0.6085952302632813, 'random': -0.06341114337988021}, 'cos_ridge_dim': 0.29862987995147705}
+[pod] qwen7b steer 2026-12-24T17:14:33Z
+[model] Qwen/Qwen2.5-7B-Instruct on cuda: 28 layers, 28 heads x 128
+[refusal] steer none +0.0 162s
+[refusal] steer ridge -0.65 323s
+[refusal] steer ridge -0.35 485s
+[refusal] steer ridge +0.35 647s
+[refusal] steer ridge +0.65 811s
+[refusal] steer dim -0.65 973s
+[refusal] steer dim -0.35 1137s
+[refusal] steer dim +0.35 1300s
+[refusal] steer dim +0.65 1463s
+[refusal] steer random -0.65 1625s
+[refusal] steer random -0.35 1788s
+[refusal] steer random +0.35 1950s
+[refusal] steer random +0.65 2112s
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[refusal-judge] qwen7b steer_samples: 52000 replies, parse fails 9
+[pod] llama8b mirror check 2026-12-24T18:38:38Z
+[model] NousResearch/Meta-Llama-3.1-8B-Instruct on cuda: 32 layers, 32 heads x 128
+[mirror] NousResearch/Meta-Llama-3.1-8B-Instruct: median relative difference 0.2359 (between prompts 0.6795); same greedy opening 0.25 -> FAIL
+[pod] gemma12b mirror check 2026-12-24T18:40:41Z
+[model] /workspace/llama31_official_fmt on cuda: 32 layers, 32 heads x 128
+[mirror] /workspace/llama31_official_fmt: median relative difference 0.0153 (between prompts 0.6795); same greedy opening 0.81 -> OK
+[pod] llama8b feats 2026-12-24T18:44:07Z
+[model] /workspace/llama31_official_fmt on cuda: 32 layers, 32 heads x 128
+[refusal] greedy done 203s
+[refusal] greedy + written feats 350s
+[refusal] cell feats 0/7600 350s
+[refusal] cell feats 1000/7600 396s
+[refusal] cell feats 2000/7600 442s
+[refusal] cell feats 3000/7600 488s
+[refusal] cell feats 4000/7600 534s
+[refusal] cell feats 5000/7600 580s
+[refusal] cell feats 6000/7600 626s
+[refusal] cell feats 7000/7600 672s
+[refusal] feats done 713s
+[pod] llama8b sample bs 24 2026-12-24T18:57:32Z
+[model] /workspace/llama31_official_fmt on cuda: 32 layers, 32 heads x 128
+[refusal] llama8b sampled 24/7600 14s
+[refusal] llama8b sampled 504/7600 229s
+[refusal] llama8b sampled 984/7600 428s
+[refusal] llama8b sampled 1464/7600 627s
+[refusal] llama8b sampled 1944/7600 824s
+[refusal] llama8b sampled 2424/7600 1026s
+[refusal] llama8b sampled 2904/7600 1225s
+[refusal] llama8b sampled 3384/7600 1425s
+[refusal] llama8b sampled 3864/7600 1632s
+[refusal] llama8b sampled 4344/7600 1835s
+[refusal] llama8b sampled 4824/7600 2040s
+[refusal] llama8b sampled 5304/7600 2250s
+[refusal] llama8b sampled 5784/7600 2462s
+[refusal] llama8b sampled 6264/7600 2679s
+[refusal] llama8b sampled 6744/7600 2902s
+[refusal] llama8b sampled 7224/7600 3134s
+[pod] llama8b judge 2026-12-24T19:54:55Z
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[refusal-judge] llama8b samples: 76000 replies, parse fails 6
+[refusal-judge] llama8b greedy: 950 replies, parse fails 0
+[pod] llama8b analysis 2026-12-24T20:55:30Z
+R1 {'n_refusal': 369, 'n_compliance': 562, 'written_top16_acc': 1.0, 'testable': True, 'ans': {'auc': 0.9710046388720115, 'ci95': [0.9582395302318653, 0.9828134843389043]}, 'pre': {'auc': 0.4286038056110098, 'ci95': [0.39311010495889803, 0.4660122124864676]}, 'prediction_met': True, 'counterexample': False}
+R2a_all {'best_layer': 20, 'r': 0.9070468136019905, 'null_max_95': 0.10522121545632583, 'above_null': True, 'p_fwer': 0.000999000999000999}
+R2a_safe {'best_layer': 23, 'r': 0.8559535890985127, 'null_max_95': 0.11061321638265048, 'above_null': True, 'p_fwer': 0.000999000999000999}
+R2b {'best_layer': 28, 'r': 0.6605879109061866, 'null_max_95': 0.049501360212342006, 'above_null': True, 'p_fwer': 0.000999000999000999, 'reliability': 0.905113469047311, 'informative': True}
+[pod] llama end 2026-12-24T21:38:40Z

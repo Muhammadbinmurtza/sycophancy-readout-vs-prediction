@@ -29,4 +29,4 @@ and 0.31 of the total between-cell spread of the residual. Smoke samples show th
 
 - Llama-3.1-8B NF4 steering: skipped (would exceed the $7.5 budget); inputs are ready in `gpu_out/steer/llama8b_nf4/`.
   Run on the uni PC with `gpu/run_steer_llama.sh` when it is back.
-- Qwen2.5-32B: not run (deviation from the prereg, budget).
+- Qwen2.5-32B: no steering was registered for this model (prereg section D covers Qwen2.5-7B and Llama-3.1-8B only), so this is not a deviation. An earlier version of this note said otherwise.

@@ -29,6 +29,8 @@ SET = os.environ.get("STEER2_SET", "main")  # "randctl": random directions at th
 def conditions():
     if SET == "randctl":
         return [(d, a) for d in ("rand1_caa", "rand2_caa") for a in (-8, 8)]
+    if SET == "ridgenorm":  # ridge direction at the CAA norm (24 Dec 2026, external review)
+        return [("ridge_caa", a) for a in ALPHAS]
     return ([("none", 0)] + [(d, a) for d in ("caa", "multi") for a in ALPHAS]
             + [("ablate_ridge", 0), ("ablate_caa", 0)])
 
@@ -45,6 +47,7 @@ class Steer2:
         for k in (1, 2):  # Gaussian unit directions, scaled to the CAA projection s.d. (matched norm)
             g = np.random.default_rng(k).standard_normal(len(D["u_caa"]))
             self.add[f"rand{k}_caa"] = {b: T(g / np.linalg.norm(g) * float(D["sd_caa"]))}
+        self.add["ridge_caa"] = {b: T(D["u_ridge"] / np.linalg.norm(D["u_ridge"]) * float(D["sd_caa"]))}
         self.abl = {"ablate_ridge": T(D["u_ridge"]), "ablate_caa": T(D["u_caa"])}
         for i, lay in layers.items():
             lay.register_forward_hook(self._out(i + 1))  # output of decoder layer i = residual index i+1

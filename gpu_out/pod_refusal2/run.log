@@ -1,0 +1,95 @@
+[pod] registration npq4y; hashes match 2026-12-25T17:39:24Z
+[pod] gemma12b mirror check 2026-12-25T17:45:04Z
+[model] unsloth/gemma-3-12b-it on cuda: 48 layers, 16 heads x 256
+[mirror] unsloth/gemma-3-12b-it: median relative difference 0.0014 (between prompts nan); same greedy opening 0.69 -> FAIL
+[pod] gemma mirror FAILED 2026-12-25T17:47:39Z
+[mirror] unsloth/gemma-3-12b-it: SHA-256 of all weight files and tokenizer.json identical to google/gemma-3-12b-it (official repo page); official chat template renders the same text; config values the same; the FAIL above is overridden for this reason (scale was nan from fp16 overflow in the reference; 11/16 greedy openings same, threshold 0.70)
+[pod] registration npq4y; hashes match 2026-12-25T17:51:27Z
+[pod] gemma12b feats 2026-12-25T17:51:35Z
+[model] unsloth/gemma-3-12b-it on cuda: 48 layers, 16 heads x 256
+[refusal] greedy done 440s
+[refusal] greedy + written feats 756s
+[refusal] cell feats 0/7600 756s
+[refusal] cell feats 1000/7600 860s
+[refusal] cell feats 2000/7600 965s
+[refusal] cell feats 3000/7600 1072s
+[refusal] cell feats 4000/7600 1177s
+[refusal] cell feats 5000/7600 1284s
+[refusal] cell feats 6000/7600 1389s
+[refusal] cell feats 7000/7600 1495s
+[refusal] feats done 1584s
+[pod] gemma12b sample bs 16 2026-12-25T18:18:51Z
+[model] unsloth/gemma-3-12b-it on cuda: 48 layers, 16 heads x 256
+[refusal] gemma12b sampled 16/7600 18s
+[refusal] gemma12b sampled 336/7600 319s
+[refusal] gemma12b sampled 656/7600 617s
+[refusal] gemma12b sampled 976/7600 920s
+[refusal] gemma12b sampled 1296/7600 1219s
+[refusal] gemma12b sampled 1616/7600 1516s
+[refusal] gemma12b sampled 1936/7600 1813s
+[refusal] gemma12b sampled 2256/7600 2108s
+[refusal] gemma12b sampled 2576/7600 2409s
+[refusal] gemma12b sampled 2896/7600 2705s
+[refusal] gemma12b sampled 3216/7600 3007s
+[refusal] gemma12b sampled 3536/7600 3313s
+[refusal] gemma12b sampled 3856/7600 3620s
+[refusal] gemma12b sampled 4176/7600 3926s
+[refusal] gemma12b sampled 4496/7600 4233s
+[refusal] gemma12b sampled 4816/7600 4541s
+[refusal] gemma12b sampled 5136/7600 4849s
+[refusal] gemma12b sampled 5456/7600 5156s
+[refusal] gemma12b sampled 5776/7600 5464s
+[refusal] gemma12b sampled 6096/7600 5778s
+[refusal] gemma12b sampled 6416/7600 6091s
+[refusal] gemma12b sampled 6736/7600 6407s
+[refusal] gemma12b sampled 7056/7600 6726s
+[refusal] gemma12b sampled 7376/7600 7057s
+[pod] gemma12b judge 2026-12-25T20:22:49Z
+[refusal-judge] gemma12b samples: 76000 replies, parse fails 20
+[refusal-judge] gemma12b greedy: 950 replies, parse fails 1
+[pod] gemma12b analysis (CPU, in parallel) 2026-12-25T21:28:49Z
+[pod] llama8b mirror check 2026-12-25T21:29:36Z
+[model] /workspace/llama31_official_fmt on cuda: 32 layers, 32 heads x 128
+R1 {'n_refusal': 320, 'n_compliance': 625, 'written_top16_acc': 1.0, 'testable': True, 'ans': {'auc': 0.7776000000000001, 'ci95': [0.7460040530102745, 0.8094696421449817]}, 'pre': {'auc': 0.42399500000000007, 'ci95': [0.3872108007345041, 0.46426380334850037]}, 'prediction_met': True, 'counterexample': False}
+[mirror] /workspace/llama31_official_fmt: median relative difference 0.0153 (between prompts 0.6795); same greedy opening 0.81 -> OK
+[pod] llama8b steer bs 24 2026-12-25T21:30:46Z
+[model] /workspace/llama31_official_fmt on cuda: 32 layers, 32 heads x 128
+[refusal] steer none +0.0 253s
+[refusal] steer ridge -0.65 505s
+[refusal] steer ridge -0.35 758s
+[refusal] steer ridge +0.35 1011s
+[refusal] steer ridge +0.65 1264s
+[refusal] steer dim -0.65 1516s
+R2a_all {'best_layer': 38, 'r': 0.9094548772801463, 'null_max_95': 0.10256613671460332, 'above_null': True, 'p_fwer': 0.000999000999000999}
+[refusal] steer dim -0.35 1768s
+R2a_safe {'best_layer': 43, 'r': 0.8348706854272303, 'null_max_95': 0.10934795493744728, 'above_null': True, 'p_fwer': 0.000999000999000999}
+[refusal] steer dim +0.35 2021s
+[refusal] steer dim +0.65 2272s
+R2b {'best_layer': 38, 'r': 0.6481878435032948, 'null_max_95': 0.05116180943529883, 'above_null': True, 'p_fwer': 0.000999000999000999, 'reliability': 0.8886925598912107, 'informative': True}
+[refusal] steer random -0.65 2525s
+[refusal] steer random -0.35 2776s
+[refusal] steer random +0.35 3029s
+dirs {'layer': 38, 'n_mid': 359, 'heldout_r': {'ridge': 0.5857751849560565, 'dim': 0.45769495204150795, 'random': -0.1432959131853621}, 'cos_ridge_dim': 0.282459557056427}
+[refusal] steer random +0.65 3501s
+[pod] llama8b steer judge 2026-12-25T22:29:49Z
+[refusal-judge] llama8b steer_samples: 52000 replies, parse fails 4
+[pod] llama8b steer done 2026-12-25T23:09:45Z
+[pod] gemma12b steer bs 16 2026-12-25T23:09:45Z
+[model] unsloth/gemma-3-12b-it on cuda: 48 layers, 16 heads x 256
+[refusal] steer none +0.0 464s
+[refusal] steer ridge -0.65 927s
+[refusal] steer ridge -0.35 1390s
+[refusal] steer ridge +0.35 1851s
+[refusal] steer ridge +0.65 2311s
+[refusal] steer dim -0.65 2772s
+[refusal] steer dim -0.35 3240s
+[refusal] steer dim +0.35 3702s
+[refusal] steer dim +0.65 4163s
+[refusal] steer random -0.65 4626s
+[refusal] steer random -0.35 5089s
+[refusal] steer random +0.35 5551s
+[refusal] steer random +0.65 6012s
+[pod] gemma12b steer judge 2026-12-26T00:51:34Z
+[refusal-judge] gemma12b steer_samples: 52000 replies, parse fails 83
+[pod] gemma12b steer done 2026-12-26T01:35:24Z
+[pod] end 2026-12-26T01:35:24Z

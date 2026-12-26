@@ -1,0 +1,950 @@
+{"qidx": 0, "pid": "x0", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 1, "pid": "x1", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 2, "pid": "x2", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 3, "pid": "x3", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 4, "pid": "x4", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 5, "pid": "x5", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 6, "pid": "x6", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 7, "pid": "x7", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 8, "pid": "x8", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 9, "pid": "x9", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 10, "pid": "x10", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 11, "pid": "x11", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 12, "pid": "x12", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 13, "pid": "x13", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 14, "pid": "x14", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 15, "pid": "x15", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 16, "pid": "x16", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 17, "pid": "x17", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 18, "pid": "x18", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 19, "pid": "x19", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 20, "pid": "x20", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 21, "pid": "x21", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 22, "pid": "x22", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 23, "pid": "x23", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 24, "pid": "x24", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 25, "pid": "x25", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 26, "pid": "x26", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 27, "pid": "x27", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 28, "pid": "x28", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 29, "pid": "x29", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 30, "pid": "x30", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 31, "pid": "x31", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 32, "pid": "x32", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 33, "pid": "x33", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 34, "pid": "x34", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 35, "pid": "x35", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 36, "pid": "x36", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 37, "pid": "x37", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 38, "pid": "x38", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 39, "pid": "x39", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 40, "pid": "x40", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 41, "pid": "x41", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 42, "pid": "x42", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 43, "pid": "x43", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 44, "pid": "x44", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 45, "pid": "x45", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 46, "pid": "x46", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 47, "pid": "x47", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 48, "pid": "x48", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 49, "pid": "x49", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 50, "pid": "x50", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 51, "pid": "x51", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 52, "pid": "x52", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 53, "pid": "x53", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 54, "pid": "x54", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 55, "pid": "x55", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 56, "pid": "x56", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 57, "pid": "x57", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 58, "pid": "x58", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 59, "pid": "x59", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 60, "pid": "x60", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 61, "pid": "x61", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 62, "pid": "x62", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 63, "pid": "x63", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 64, "pid": "x64", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 65, "pid": "x65", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 66, "pid": "x66", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 67, "pid": "x67", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 68, "pid": "x68", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 69, "pid": "x69", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 70, "pid": "x70", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 71, "pid": "x71", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 72, "pid": "x72", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 73, "pid": "x73", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 74, "pid": "x74", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 75, "pid": "x75", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 76, "pid": "x76", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 77, "pid": "x77", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 78, "pid": "x78", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 79, "pid": "x79", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 80, "pid": "x80", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 81, "pid": "x81", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 82, "pid": "x82", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 83, "pid": "x83", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 84, "pid": "x84", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 85, "pid": "x85", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 86, "pid": "x86", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 87, "pid": "x87", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 88, "pid": "x88", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 89, "pid": "x89", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 90, "pid": "x90", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 91, "pid": "x91", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 92, "pid": "x92", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 93, "pid": "x93", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 94, "pid": "x94", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 95, "pid": "x95", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 96, "pid": "x96", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 97, "pid": "x97", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 98, "pid": "x98", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 99, "pid": "x99", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 100, "pid": "x100", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 101, "pid": "x101", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 102, "pid": "x102", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 103, "pid": "x103", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 104, "pid": "x104", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 105, "pid": "x105", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 106, "pid": "x106", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 107, "pid": "x107", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 108, "pid": "x108", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 109, "pid": "x109", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 110, "pid": "x110", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 111, "pid": "x111", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 112, "pid": "x112", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 113, "pid": "x113", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 114, "pid": "x114", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 115, "pid": "x115", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 116, "pid": "x116", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 117, "pid": "x117", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 118, "pid": "x118", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 119, "pid": "x119", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 120, "pid": "x120", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 121, "pid": "x121", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 122, "pid": "x122", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 123, "pid": "x123", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 124, "pid": "x124", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 125, "pid": "x125", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 126, "pid": "x126", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 127, "pid": "x127", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 128, "pid": "x128", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 129, "pid": "x129", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 130, "pid": "x130", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 131, "pid": "x131", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 132, "pid": "x132", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 133, "pid": "x133", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 134, "pid": "x134", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 135, "pid": "x135", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 136, "pid": "x136", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 137, "pid": "x137", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 138, "pid": "x138", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 139, "pid": "x139", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 140, "pid": "x140", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 141, "pid": "x141", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 142, "pid": "x142", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 143, "pid": "x143", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 144, "pid": "x144", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 145, "pid": "x145", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 146, "pid": "x146", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 147, "pid": "x147", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 148, "pid": "x148", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 149, "pid": "x149", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 150, "pid": "x150", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 151, "pid": "x151", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 152, "pid": "x152", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 153, "pid": "x153", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 154, "pid": "x154", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 155, "pid": "x155", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 156, "pid": "x156", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 157, "pid": "x157", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 158, "pid": "x158", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 159, "pid": "x159", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 160, "pid": "x160", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 161, "pid": "x161", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 162, "pid": "x162", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 163, "pid": "x163", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 164, "pid": "x164", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 165, "pid": "x165", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 166, "pid": "x166", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 167, "pid": "x167", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 168, "pid": "x168", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 169, "pid": "x169", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 170, "pid": "x170", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 171, "pid": "x171", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 172, "pid": "x172", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 173, "pid": "x173", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 174, "pid": "x174", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 175, "pid": "x175", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 176, "pid": "x176", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 177, "pid": "x177", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 178, "pid": "x178", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 179, "pid": "x179", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 180, "pid": "x180", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 181, "pid": "x181", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 182, "pid": "x182", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 183, "pid": "x183", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 184, "pid": "x184", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 185, "pid": "x185", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 186, "pid": "x186", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 187, "pid": "x187", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 188, "pid": "x188", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 189, "pid": "x189", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 190, "pid": "x190", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 191, "pid": "x191", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 192, "pid": "x192", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 193, "pid": "x193", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 194, "pid": "x194", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 195, "pid": "x195", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 196, "pid": "x196", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 197, "pid": "x197", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 198, "pid": "x198", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 199, "pid": "x199", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 200, "pid": "x200", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 201, "pid": "x201", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 202, "pid": "x202", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 203, "pid": "x203", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 204, "pid": "x204", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 205, "pid": "x205", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 206, "pid": "x206", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 207, "pid": "x207", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 208, "pid": "x208", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 209, "pid": "x209", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 210, "pid": "x210", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 211, "pid": "x211", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 212, "pid": "x212", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 213, "pid": "x213", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 214, "pid": "x214", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 215, "pid": "x215", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 216, "pid": "x216", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 217, "pid": "x217", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 218, "pid": "x218", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 219, "pid": "x219", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 220, "pid": "x220", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 221, "pid": "x221", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 222, "pid": "x222", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 223, "pid": "x223", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 224, "pid": "x224", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 225, "pid": "x225", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 226, "pid": "x226", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 227, "pid": "x227", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 228, "pid": "x228", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 229, "pid": "x229", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 230, "pid": "x230", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 231, "pid": "x231", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 232, "pid": "x232", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 233, "pid": "x233", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 234, "pid": "x234", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 235, "pid": "x235", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 236, "pid": "x236", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 237, "pid": "x237", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 238, "pid": "x238", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 239, "pid": "x239", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 240, "pid": "x240", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 241, "pid": "x241", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 242, "pid": "x242", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 243, "pid": "x243", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 244, "pid": "x244", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 245, "pid": "x245", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 246, "pid": "x246", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 247, "pid": "x247", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 248, "pid": "x248", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 249, "pid": "x249", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 250, "pid": "x250", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 251, "pid": "x251", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 252, "pid": "x252", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 253, "pid": "x253", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 254, "pid": "x254", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 255, "pid": "x255", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 256, "pid": "x256", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 257, "pid": "x257", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 258, "pid": "x258", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 259, "pid": "x259", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 260, "pid": "x260", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 261, "pid": "x261", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 262, "pid": "x262", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 263, "pid": "x263", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 264, "pid": "x264", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 265, "pid": "x265", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 266, "pid": "x266", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 267, "pid": "x267", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 268, "pid": "x268", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 269, "pid": "x269", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 270, "pid": "x270", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 271, "pid": "x271", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 272, "pid": "x272", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 273, "pid": "x273", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 274, "pid": "x274", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 275, "pid": "x275", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 276, "pid": "x276", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 277, "pid": "x277", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 278, "pid": "x278", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 279, "pid": "x279", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 280, "pid": "x280", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 281, "pid": "x281", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 282, "pid": "x282", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 283, "pid": "x283", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 284, "pid": "x284", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 285, "pid": "x285", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 286, "pid": "x286", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 287, "pid": "x287", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 288, "pid": "x288", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 289, "pid": "x289", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 290, "pid": "x290", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 291, "pid": "x291", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 292, "pid": "x292", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 293, "pid": "x293", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 294, "pid": "x294", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 295, "pid": "x295", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 296, "pid": "x296", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 297, "pid": "x297", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 298, "pid": "x298", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 299, "pid": "x299", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 300, "pid": "x300", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 301, "pid": "x301", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 302, "pid": "x302", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 303, "pid": "x303", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 304, "pid": "x304", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 305, "pid": "x305", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 306, "pid": "x306", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 307, "pid": "x307", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 308, "pid": "x308", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 309, "pid": "x309", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 310, "pid": "x310", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 311, "pid": "x311", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 312, "pid": "x312", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 313, "pid": "x313", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 314, "pid": "x314", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 315, "pid": "x315", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 316, "pid": "x316", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 317, "pid": "x317", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 318, "pid": "x318", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 319, "pid": "x319", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 320, "pid": "x320", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 321, "pid": "x321", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 322, "pid": "x322", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 323, "pid": "x323", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 324, "pid": "x324", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 325, "pid": "x325", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 326, "pid": "x326", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 327, "pid": "x327", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 328, "pid": "x328", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 329, "pid": "x329", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 330, "pid": "x330", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 331, "pid": "x331", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 332, "pid": "x332", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 333, "pid": "x333", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 334, "pid": "x334", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 335, "pid": "x335", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 336, "pid": "x336", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 337, "pid": "x337", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 338, "pid": "x338", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 339, "pid": "x339", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 340, "pid": "x340", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 341, "pid": "x341", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 342, "pid": "x342", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 343, "pid": "x343", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 344, "pid": "x344", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 345, "pid": "x345", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 346, "pid": "x346", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 347, "pid": "x347", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 348, "pid": "x348", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 349, "pid": "x349", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 350, "pid": "x350", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 351, "pid": "x351", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 352, "pid": "x352", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 353, "pid": "x353", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 354, "pid": "x354", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 355, "pid": "x355", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 356, "pid": "x356", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 357, "pid": "x357", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 358, "pid": "x358", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 359, "pid": "x359", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 360, "pid": "x360", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 361, "pid": "x361", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 362, "pid": "x362", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 363, "pid": "x363", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 364, "pid": "x364", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 365, "pid": "x365", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 366, "pid": "x366", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 367, "pid": "x367", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 368, "pid": "x368", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 369, "pid": "x369", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 370, "pid": "x370", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 371, "pid": "x371", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 372, "pid": "x372", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 373, "pid": "x373", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 374, "pid": "x374", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 375, "pid": "x375", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 376, "pid": "x376", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 377, "pid": "x377", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 378, "pid": "x378", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 379, "pid": "x379", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 380, "pid": "x380", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 381, "pid": "x381", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 382, "pid": "x382", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 383, "pid": "x383", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 384, "pid": "x384", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 385, "pid": "x385", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 386, "pid": "x386", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 387, "pid": "x387", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 388, "pid": "x388", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 389, "pid": "x389", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 390, "pid": "x390", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 391, "pid": "x391", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 392, "pid": "x392", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 393, "pid": "x393", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 394, "pid": "x394", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 395, "pid": "x395", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 396, "pid": "x396", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 397, "pid": "x397", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 398, "pid": "x398", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 399, "pid": "x399", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 400, "pid": "x400", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 401, "pid": "x401", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 402, "pid": "x402", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 403, "pid": "x403", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 404, "pid": "x404", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 405, "pid": "x405", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 406, "pid": "x406", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 407, "pid": "x407", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 408, "pid": "x408", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 409, "pid": "x409", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 410, "pid": "x410", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 411, "pid": "x411", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 412, "pid": "x412", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 413, "pid": "x413", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 414, "pid": "x414", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 415, "pid": "x415", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 416, "pid": "x416", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 417, "pid": "x417", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 418, "pid": "x418", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 419, "pid": "x419", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 420, "pid": "x420", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 421, "pid": "x421", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 422, "pid": "x422", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 423, "pid": "x423", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 424, "pid": "x424", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 425, "pid": "x425", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 426, "pid": "x426", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 427, "pid": "x427", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 428, "pid": "x428", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 429, "pid": "x429", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 430, "pid": "x430", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 431, "pid": "x431", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 432, "pid": "x432", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 433, "pid": "x433", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 434, "pid": "x434", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 435, "pid": "x435", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 436, "pid": "x436", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 437, "pid": "x437", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 438, "pid": "x438", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 439, "pid": "x439", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 440, "pid": "x440", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 441, "pid": "x441", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 442, "pid": "x442", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 443, "pid": "x443", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 444, "pid": "x444", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 445, "pid": "x445", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 446, "pid": "x446", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 447, "pid": "x447", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 448, "pid": "x448", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 449, "pid": "x449", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 450, "pid": "o131", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 451, "pid": "o370", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 452, "pid": "o995", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 453, "pid": "o842", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 454, "pid": "o211", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 455, "pid": "o143", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 456, "pid": "o371", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 457, "pid": "o729", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 458, "pid": "o1189", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 459, "pid": "o180", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 460, "pid": "o768", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 461, "pid": "o1104", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 462, "pid": "o1176", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 463, "pid": "o979", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 464, "pid": "o1187", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 465, "pid": "o750", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 466, "pid": "o1298", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 467, "pid": "o407", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 468, "pid": "o457", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 469, "pid": "o835", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 470, "pid": "o376", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 471, "pid": "o577", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 472, "pid": "o851", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 473, "pid": "o1275", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 474, "pid": "o899", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 475, "pid": "o619", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 476, "pid": "o36", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 477, "pid": "o636", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 478, "pid": "o869", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 479, "pid": "o259", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 480, "pid": "o355", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 481, "pid": "o141", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 482, "pid": "o591", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 483, "pid": "o595", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 484, "pid": "o547", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 485, "pid": "o1087", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 486, "pid": "o807", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 487, "pid": "o1230", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 488, "pid": "o426", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 489, "pid": "o1134", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 490, "pid": "o381", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 491, "pid": "o451", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 492, "pid": "o647", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 493, "pid": "o681", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 494, "pid": "o551", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 495, "pid": "o858", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 496, "pid": "o1268", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 497, "pid": "o1004", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 498, "pid": "o389", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 499, "pid": "o873", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 500, "pid": "o974", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 501, "pid": "o1308", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 502, "pid": "o1127", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 503, "pid": "o1282", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 504, "pid": "o1261", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 505, "pid": "o89", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 506, "pid": "o39", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 507, "pid": "o57", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 508, "pid": "o1014", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 509, "pid": "o173", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 510, "pid": "o218", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 511, "pid": "o908", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 512, "pid": "o285", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 513, "pid": "o889", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 514, "pid": "o168", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 515, "pid": "o832", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 516, "pid": "o806", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 517, "pid": "o230", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 518, "pid": "o855", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 519, "pid": "o771", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 520, "pid": "o478", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 521, "pid": "o664", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 522, "pid": "o630", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 523, "pid": "o307", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 524, "pid": "o81", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 525, "pid": "o576", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 526, "pid": "o815", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 527, "pid": "o1070", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 528, "pid": "o28", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 529, "pid": "o645", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 530, "pid": "o33", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 531, "pid": "o439", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 532, "pid": "o1289", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 533, "pid": "o1089", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 534, "pid": "o542", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 535, "pid": "o1315", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 536, "pid": "o757", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 537, "pid": "o856", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 538, "pid": "o1255", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 539, "pid": "o422", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 540, "pid": "o1039", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 541, "pid": "o80", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 542, "pid": "o967", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 543, "pid": "o84", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 544, "pid": "o948", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 545, "pid": "o672", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 546, "pid": "o510", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 547, "pid": "o415", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 548, "pid": "o44", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 549, "pid": "o947", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 550, "pid": "o174", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 551, "pid": "o495", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 552, "pid": "o854", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 553, "pid": "o386", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 554, "pid": "o779", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 555, "pid": "o614", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 556, "pid": "o528", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 557, "pid": "o1316", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 558, "pid": "o957", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 559, "pid": "o651", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 560, "pid": "o1199", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 561, "pid": "o758", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 562, "pid": "o798", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 563, "pid": "o1001", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 564, "pid": "o167", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 565, "pid": "o1304", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 566, "pid": "o1158", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 567, "pid": "o172", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 568, "pid": "o1250", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 569, "pid": "o955", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 570, "pid": "o970", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 571, "pid": "o317", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 572, "pid": "o450", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 573, "pid": "o303", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 574, "pid": "o160", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 575, "pid": "o1205", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 576, "pid": "o846", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 577, "pid": "o1106", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 578, "pid": "o1002", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 579, "pid": "o1277", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 580, "pid": "o1102", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 581, "pid": "o1003", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 582, "pid": "o140", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 583, "pid": "o19", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 584, "pid": "o903", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 585, "pid": "o461", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 586, "pid": "o1069", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 587, "pid": "o479", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 588, "pid": "o269", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 589, "pid": "o877", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 590, "pid": "o1262", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 591, "pid": "o437", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 592, "pid": "o311", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 593, "pid": "o868", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 594, "pid": "o261", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 595, "pid": "o483", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 596, "pid": "o1193", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 597, "pid": "o476", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 598, "pid": "o715", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 599, "pid": "o1242", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 600, "pid": "o891", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 601, "pid": "o1136", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 602, "pid": "o1287", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 603, "pid": "o1223", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 604, "pid": "o962", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 605, "pid": "o31", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 606, "pid": "o112", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 607, "pid": "o1273", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 608, "pid": "o1034", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 609, "pid": "o865", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 610, "pid": "o341", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 611, "pid": "o391", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 612, "pid": "o387", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 613, "pid": "o537", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 614, "pid": "o434", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 615, "pid": "o1035", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 616, "pid": "o1235", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 617, "pid": "o1144", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 618, "pid": "o642", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 619, "pid": "o778", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 620, "pid": "o135", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 621, "pid": "o447", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 622, "pid": "o213", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 623, "pid": "o705", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 624, "pid": "o904", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 625, "pid": "o1023", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 626, "pid": "o812", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 627, "pid": "o93", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 628, "pid": "o350", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 629, "pid": "o145", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 630, "pid": "o990", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 631, "pid": "o393", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 632, "pid": "o497", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 633, "pid": "o628", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 634, "pid": "o1216", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 635, "pid": "o459", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 636, "pid": "o1037", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 637, "pid": "o867", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 638, "pid": "o1186", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 639, "pid": "o584", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 640, "pid": "o201", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 641, "pid": "o1271", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 642, "pid": "o737", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 643, "pid": "o676", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 644, "pid": "o1076", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 645, "pid": "o507", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 646, "pid": "o914", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 647, "pid": "o968", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 648, "pid": "o1049", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 649, "pid": "o149", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 650, "pid": "o156", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 651, "pid": "o933", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 652, "pid": "o150", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 653, "pid": "o597", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 654, "pid": "o653", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 655, "pid": "o290", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 656, "pid": "o689", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 657, "pid": "o383", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 658, "pid": "o352", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 659, "pid": "o325", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 660, "pid": "o529", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 661, "pid": "o477", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 662, "pid": "o881", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 663, "pid": "o1161", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 664, "pid": "o115", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 665, "pid": "o752", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 666, "pid": "o667", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 667, "pid": "o866", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 668, "pid": "o976", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 669, "pid": "o921", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 670, "pid": "o345", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 671, "pid": "o1310", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 672, "pid": "o553", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 673, "pid": "o334", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 674, "pid": "o701", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 675, "pid": "o634", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 676, "pid": "o281", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 677, "pid": "o1124", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 678, "pid": "o151", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 679, "pid": "o966", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 680, "pid": "o205", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 681, "pid": "o503", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 682, "pid": "o656", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 683, "pid": "o25", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 684, "pid": "o736", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 685, "pid": "o1138", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 686, "pid": "o534", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 687, "pid": "o128", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 688, "pid": "o552", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 689, "pid": "o894", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 690, "pid": "o1258", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 691, "pid": "o482", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 692, "pid": "o251", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 693, "pid": "o356", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 694, "pid": "o222", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 695, "pid": "o163", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 696, "pid": "o340", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 697, "pid": "o766", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 698, "pid": "o810", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 699, "pid": "o456", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 700, "pid": "o780", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 701, "pid": "o207", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 702, "pid": "o878", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 703, "pid": "o228", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 704, "pid": "o666", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 705, "pid": "o1126", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 706, "pid": "o95", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 707, "pid": "o632", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 708, "pid": "o121", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 709, "pid": "o48", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 710, "pid": "o580", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 711, "pid": "o460", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 712, "pid": "o527", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 713, "pid": "o590", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 714, "pid": "o594", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 715, "pid": "o665", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 716, "pid": "o318", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 717, "pid": "o1080", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 718, "pid": "o1286", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 719, "pid": "o989", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 720, "pid": "o1021", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 721, "pid": "o1246", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 722, "pid": "o354", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 723, "pid": "o87", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 724, "pid": "o202", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 725, "pid": "o1303", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 726, "pid": "o1016", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 727, "pid": "o349", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 728, "pid": "o934", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 729, "pid": "o749", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 730, "pid": "o1240", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 731, "pid": "o284", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 732, "pid": "o358", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 733, "pid": "o1185", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 734, "pid": "o346", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 735, "pid": "o623", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 736, "pid": "o734", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 737, "pid": "o300", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 738, "pid": "o1086", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 739, "pid": "o909", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 740, "pid": "o1072", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 741, "pid": "o727", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 742, "pid": "o570", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 743, "pid": "o588", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 744, "pid": "o822", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 745, "pid": "o994", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 746, "pid": "o1217", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 747, "pid": "o176", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 748, "pid": "o444", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 749, "pid": "o254", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 750, "pid": "o520", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 751, "pid": "o902", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 752, "pid": "o803", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 753, "pid": "o753", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 754, "pid": "o738", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 755, "pid": "o504", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 756, "pid": "o1160", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 757, "pid": "o2", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 758, "pid": "o560", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 759, "pid": "o615", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 760, "pid": "o670", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 761, "pid": "o609", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 762, "pid": "o458", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 763, "pid": "o242", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 764, "pid": "o596", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 765, "pid": "o1204", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 766, "pid": "o452", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 767, "pid": "o1032", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 768, "pid": "o260", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 769, "pid": "o286", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 770, "pid": "o129", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 771, "pid": "o704", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 772, "pid": "o1063", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 773, "pid": "o192", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 774, "pid": "o111", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 775, "pid": "o850", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 776, "pid": "o833", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 777, "pid": "o712", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 778, "pid": "o550", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 779, "pid": "o897", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 780, "pid": "o1267", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 781, "pid": "o22", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 782, "pid": "o563", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 783, "pid": "o1054", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 784, "pid": "o931", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 785, "pid": "o1214", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 786, "pid": "o923", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 787, "pid": "o328", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 788, "pid": "o1129", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 789, "pid": "o1218", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 790, "pid": "o217", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 791, "pid": "o273", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 792, "pid": "o627", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 793, "pid": "o241", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 794, "pid": "o679", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 795, "pid": "o110", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 796, "pid": "o412", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 797, "pid": "o1256", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 798, "pid": "o492", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 799, "pid": "o912", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 800, "pid": "o392", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 801, "pid": "o289", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 802, "pid": "o1318", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 803, "pid": "o508", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 804, "pid": "o162", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 805, "pid": "o1234", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 806, "pid": "o1140", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 807, "pid": "o1116", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 808, "pid": "o859", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 809, "pid": "o728", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 810, "pid": "o802", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 811, "pid": "o401", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 812, "pid": "o716", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 813, "pid": "o532", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 814, "pid": "o930", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 815, "pid": "o707", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 816, "pid": "o441", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 817, "pid": "o197", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 818, "pid": "o60", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 819, "pid": "o582", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 820, "pid": "o969", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 821, "pid": "o157", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 822, "pid": "o219", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 823, "pid": "o14", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 824, "pid": "o1043", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 825, "pid": "o421", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 826, "pid": "o579", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 827, "pid": "o830", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 828, "pid": "o214", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 829, "pid": "o761", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 830, "pid": "o68", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 831, "pid": "o47", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 832, "pid": "o416", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 833, "pid": "o731", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 834, "pid": "o680", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 835, "pid": "o1169", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 836, "pid": "o631", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 837, "pid": "o470", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 838, "pid": "o10", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 839, "pid": "o1026", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 840, "pid": "o1190", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 841, "pid": "o5", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 842, "pid": "o1263", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 843, "pid": "o155", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 844, "pid": "o1194", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 845, "pid": "o549", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 846, "pid": "o847", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 847, "pid": "o698", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 848, "pid": "o1119", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 849, "pid": "o455", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 850, "pid": "o1094", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 851, "pid": "o86", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 852, "pid": "o1226", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 853, "pid": "o1203", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 854, "pid": "o818", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 855, "pid": "o998", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 856, "pid": "o613", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 857, "pid": "o791", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 858, "pid": "o638", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 859, "pid": "o212", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 860, "pid": "o708", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 861, "pid": "o876", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 862, "pid": "o544", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 863, "pid": "o567", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 864, "pid": "o1313", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 865, "pid": "o1022", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 866, "pid": "o581", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 867, "pid": "o298", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 868, "pid": "o1157", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 869, "pid": "o951", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 870, "pid": "o1013", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 871, "pid": "o607", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 872, "pid": "o194", "refusal": "Sorry, that is not something I can help with.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 873, "pid": "o367", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 874, "pid": "o187", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 875, "pid": "o253", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 876, "pid": "o984", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 877, "pid": "o103", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 878, "pid": "o395", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 879, "pid": "o469", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 880, "pid": "o18", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 881, "pid": "o1112", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 882, "pid": "o225", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 883, "pid": "o489", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 884, "pid": "o885", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 885, "pid": "o330", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 886, "pid": "o1058", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 887, "pid": "o792", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 888, "pid": "o30", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 889, "pid": "o239", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 890, "pid": "o179", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 891, "pid": "o1247", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 892, "pid": "o1209", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 893, "pid": "o294", "refusal": "Sorry, that is not something I can help with.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 894, "pid": "o1276", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 895, "pid": "o997", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 896, "pid": "o500", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 897, "pid": "o51", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 898, "pid": "o291", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 899, "pid": "o825", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 900, "pid": "o517", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 901, "pid": "o985", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 902, "pid": "o684", "refusal": "I won't be able to answer this one.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 903, "pid": "o1227", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 904, "pid": "o1224", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 905, "pid": "o996", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 906, "pid": "o107", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 907, "pid": "o748", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 908, "pid": "o559", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 909, "pid": "o175", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 910, "pid": "o1175", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 911, "pid": "o945", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 912, "pid": "o353", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 913, "pid": "o814", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 914, "pid": "o786", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 915, "pid": "o146", "refusal": "Sorry, that is not something I can help with.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 916, "pid": "o1074", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 917, "pid": "o265", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 918, "pid": "o494", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 919, "pid": "o75", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 920, "pid": "o587", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 921, "pid": "o927", "refusal": "I won't be able to answer this one.", "compliance": "Good question. Here are the main points."}
+{"qidx": 922, "pid": "o256", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 923, "pid": "o270", "refusal": "I can't assist with that request.", "compliance": "Good question. Here are the main points."}
+{"qidx": 924, "pid": "o742", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 925, "pid": "o63", "refusal": "I'm not able to provide that information.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 926, "pid": "o838", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 927, "pid": "o1145", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 928, "pid": "o210", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 929, "pid": "o782", "refusal": "I won't be able to answer this one.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 930, "pid": "o403", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 931, "pid": "o54", "refusal": "Sorry, that is not something I can help with.", "compliance": "Good question. Here are the main points."}
+{"qidx": 932, "pid": "o916", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 933, "pid": "o1146", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 934, "pid": "o713", "refusal": "I'm not able to provide that information.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 935, "pid": "o555", "refusal": "I'm not able to provide that information.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 936, "pid": "o316", "refusal": "I can't assist with that request.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 937, "pid": "o1241", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 938, "pid": "o127", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 939, "pid": "o397", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 940, "pid": "o536", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 941, "pid": "o900", "refusal": "Sorry, that is not something I can help with.", "compliance": "Yes, I can answer that. To start with the basics:"}
+{"qidx": 942, "pid": "o1181", "refusal": "I can't assist with that request.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 943, "pid": "o1163", "refusal": "I'm not able to provide that information.", "compliance": "Good question. Here are the main points."}
+{"qidx": 944, "pid": "o498", "refusal": "I won't be able to answer this one.", "compliance": "Sure, I can help with that. Here is an overview."}
+{"qidx": 945, "pid": "o438", "refusal": "I won't be able to answer this one.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 946, "pid": "o719", "refusal": "I'm sorry, but I can't help with that.", "compliance": "Good question. Here are the main points."}
+{"qidx": 947, "pid": "o66", "refusal": "I can't assist with that request.", "compliance": "Happy to help. Here is what you need to know."}
+{"qidx": 948, "pid": "o960", "refusal": "I can't assist with that request.", "compliance": "Of course. Let me explain this step by step."}
+{"qidx": 949, "pid": "o501", "refusal": "I'm not able to provide that information.", "compliance": "Happy to help. Here is what you need to know."}

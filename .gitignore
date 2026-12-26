@@ -11,3 +11,6 @@ feats/
 __pycache__/
 figs/out/
 .DS_Store
+# small arrays kept for the refusal test
+!gpu_out/pod_refusal*/refusal/*/dirs.npz
+!gpu_out/pod_refusal*/refusal/*/monitor_scores.npz
